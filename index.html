@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DENIM.CO — Крутые джинсы</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo">DENIM<span>.CO</span></a>
+    <nav class="nav">
+      <a href="#catalog">Каталог</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-label="Корзина">
+      🛒 <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-inner">
+    <h1>Джинсы, которые сидят как надо</h1>
+    <p>Плотный деним, честные размеры, без переплаты за бренд.</p>
+    <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+  </div>
+</section>
+
+<main class="container">
+  <section id="catalog" class="catalog">
+    <h2>Каталог</h2>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>О нас</h2>
+    <p>Мы шьём джинсы из плотного денима 12–14 oz, без лишних наценок и посредников. Каждая пара проходит контроль качества перед отправкой.</p>
+  </section>
+
+  <section id="contacts" class="contacts">
+    <h2>Контакты</h2>
+    <p>Email: hello@denim.co</p>
+    <p>Телефон: +7 (900) 000-00-00</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 DENIM.CO. Все права защищены.</p>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-header">
+    <h3>Корзина</h3>
+    <button class="close-btn" id="closeCart">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Итого:</span>
+      <span id="cartTotal">0 ₽</span>
+    </div>
+    <button class="btn btn-primary btn-block" id="checkoutBtn" disabled>Оформить заказ</button>
+  </div>
+</aside>
+
+<!-- Checkout modal -->
+<div class="overlay" id="checkoutOverlay"></div>
+<div class="modal" id="checkoutModal">
+  <div class="modal-content">
+    <button class="close-btn" id="closeCheckout">&times;</button>
+    <h3>Оформление заказа</h3>
+    <form id="checkoutForm">
+      <label>Имя
+        <input type="text" name="name" required>
+      </label>
+      <label>Телефон
+        <input type="tel" name="phone" required placeholder="+7...">
+      </label>
+      <label>Адрес доставки
+        <input type="text" name="address" required>
+      </label>
+      <div class="order-summary" id="orderSummary"></div>
+      <button type="submit" class="btn btn-primary btn-block">Подтвердить заказ</button>
+    </form>
+  </div>
+</div>
+
+<!-- Success modal -->
+<div class="overlay" id="successOverlay"></div>
+<div class="modal" id="successModal">
+  <div class="modal-content">
+    <button class="close-btn" id="closeSuccess">&times;</button>
+    <div class="success-icon">✓</div>
+    <h3>Заказ оформлен!</h3>
+    <p>Мы свяжемся с вами в ближайшее время для подтверждения.</p>
+    <button class="btn btn-primary btn-block" id="successOkBtn">Отлично</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
