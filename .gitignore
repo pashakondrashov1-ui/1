@@ -1,3 +1,5 @@
 node_modules/
 agentshield-results.sarif
 agentshield-evidence/
+__pycache__/
+*.pyc
