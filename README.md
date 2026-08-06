@@ -35,3 +35,12 @@ A GitHub Actions workflow (`.github/workflows/agentshield.yml`) runs AgentShield
 pip install -r scripts/requirements.txt
 python scripts/photos_to_video.py -i ./photos -o out.mp4 --duration 3 --fps 30 --transition 1 --audio music.mp3
 ```
+
+## Photos to Instagram Reel
+
+`scripts/photos_to_reel.py` builds a vertical (1080x1920, 9:16) Reel of a fixed total length from a folder of photos, with a subtle Ken Burns zoom, crossfade transitions, and optional background music.
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/photos_to_reel.py -i ./photos -o reel.mp4 --duration 20 --audio music.mp3
+```
