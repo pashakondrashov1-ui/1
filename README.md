@@ -26,3 +26,12 @@ npm run scan:fix
 ## CI
 
 A GitHub Actions workflow (`.github/workflows/agentshield.yml`) runs AgentShield on every push to `main` and on every pull request, failing the build on findings at or above `medium` severity.
+
+## Photos to video
+
+`scripts/photos_to_video.py` builds an MP4 slideshow from a folder of photos, with configurable per-photo duration, resolution, crossfade transitions, and optional background music.
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/photos_to_video.py -i ./photos -o out.mp4 --duration 3 --fps 30 --transition 1 --audio music.mp3
+```
