@@ -1,0 +1,13 @@
+{
+  "name": "1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Repository secured with AgentShield (https://github.com/affaan-m/agentshield)",
+  "scripts": {
+    "scan": "agentshield scan",
+    "scan:fix": "agentshield scan --fix"
+  },
+  "devDependencies": {
+    "ecc-agentshield": "^1"
+  }
+}
